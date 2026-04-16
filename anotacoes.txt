@@ -1,0 +1,6 @@
+git init
+git status
+git add
+git comment -m "first commit"
+git remote add origin https://github.com/thamyresmm46-beep/aulasFuncoes2.git
+git push -u origin main
